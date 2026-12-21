@@ -105,8 +105,8 @@ Kalau mau diskusi soal project, kolaborasi, atau sekadar ngobrol soal ngoding, *
 ### GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hafizhmaulanayusuf6-gif&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=c9d1d9&icon_color=38bdf8&ring_color=38bdf8" alt="Hafizh GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafizhmaulanayusuf6-gif&layout=compact&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=c9d1d9" alt="Most Used Languages" />
+  <img height="165" src="https://github-readme-stats-ten-gamma-49.vercel.app/api?username=hafizhmaulanayusuf6-gif&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=c9d1d9&icon_color=38bdf8&ring_color=38bdf8" alt="Hafizh GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-ten-gamma-49.vercel.app/api/top-langs/?username=hafizhmaulanayusuf6-gif&layout=compact&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=c9d1d9" alt="Most Used Languages" />
 </p>
 
 <p>
