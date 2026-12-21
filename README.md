@@ -1,21 +1,157 @@
-# 💫 About Me:
-### 🚀Hello! I’m Hafizh, a software development student who enjoys creating things and<br>learning through hands-on practice.<br><br>- 🔭 I’m currently working on **[Ui_ZieSocial](https://github.com/hafizhmaulanayusuf6-gif/Ui_ZieSocial)**<br>- 🌱 I’m currently learning **Flutter**<br>- 👯 I’m looking to collaborate on **[kedai_senja](https://github.com/hafizhmaulanayusuf6-gif/kedai_senja)**<br>- 📫 How to reach me: **hafizhmaulana6@gmail.com**
+<!-- HEADER BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:172554,100:1d4ed8&height=200&section=header&text=Hafizh%20%7C%20FIZZ.DEV&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Development%20Student%20%E2%80%A2%20Indonesia&descAlignY=60&descSize=16" width="100%" />
+</p>
 
+<!-- TYPING ANIMATION & BADGES -->
+<div align="center">
+  <a href="https://fizzdev.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Flutter+%26+Dart+Mobile+Developer;Laravel+%26+Full-Stack+Web+Developer;Building+Real-World+Projects;Always+Learning+%26+Improving" alt="Typing SVG" />
+  </a>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hafizhmaulanayusuf_) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@fizzz_159) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hafizhmaulanayusuf6@gmail.com) 
-
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=hafizhmaulanayusuf6-gif&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=hafizhmaulanayusuf6-gif&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=hafizhmaulanayusuf6-gif&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=hafizhmaulanayusuf6-gif&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=hafizhmaulanayusuf6-gif&label=Views&color=1f6feb&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/hafizhmaulanayusuf6-gif?label=Followers&style=flat-square&color=1f6feb&labelColor=161b22" alt="Followers" />
+  </p>
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=hafizhmaulanayusuf6-gif&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About Me
+
+Halo, saya **Hafizh** (`FIZZ.DEV`), seorang pelajar *Software Development* yang suka membangun aplikasi web dan mobile secara langsung dari ide menjadi produk nyata.
+
+Saat ini saya sedang fokus memperdalam **Flutter** dan pengembangan aplikasi Full-Stack (seperti project `Ui_ZieSocial`, `Plasvora`, `Kasir-Kasly`, dan `kedai_senja`). Bagi saya, belajar paling efektif adalah lewat praktik langsung, eksperimen, dan kolaborasi.
+
+Kalau mau diskusi soal project, kolaborasi, atau sekadar ngobrol soal ngoding, *feel free to reach out*.
+
+---
+
+<div align="center">
+
+### Tech Stack
+
+**Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart" />
+</p>
+
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,react,vue" />
+</p>
+
+**Backend & Database**
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql" />
+</p>
+
+**Tools & Design**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+### What I Focus On
+
+<table>
+  <tr>
+    <th align="center" width="160">Mobile</th>
+    <th align="center" width="160">Frontend</th>
+    <th align="center" width="160">Backend</th>
+    <th align="center" width="160">Tools & Other</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      Flutter<br/>
+      Dart<br/>
+      Mobile UI<br/>
+      REST API Integration
+    </td>
+    <td align="center" valign="top">
+      HTML & CSS<br/>
+      JavaScript & TS<br/>
+      React & Vue<br/>
+      Bootstrap<br/>
+      Responsive UI
+    </td>
+    <td align="center" valign="top">
+      Laravel<br/>
+      PHP<br/>
+      Node.js<br/>
+      MySQL<br/>
+      CRUD & Auth
+    </td>
+    <td align="center" valign="top">
+      Git & GitHub<br/>
+      Figma UI/UX<br/>
+      Clean Code<br/>
+      Web3.js
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+### GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hafizhmaulanayusuf6-gif&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=c9d1d9&icon_color=38bdf8&ring_color=38bdf8" alt="Hafizh GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafizhmaulanayusuf6-gif&layout=compact&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=c9d1d9" alt="Most Used Languages" />
+</p>
+
+<p>
+  <img height="165" src="https://streak-stats.demolab.com?user=hafizhmaulanayusuf6-gif&background=0d1117&border=30363d&stroke=30363d&ring=38bdf8&fire=f97316&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
+</p>
+
+<!-- ANIMASI ULAR KONTRIBUSI (Aktif setelah Langkah 2) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hafizhmaulanayusuf6-gif/hafizhmaulanayusuf6-gif/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hafizhmaulanayusuf6-gif/hafizhmaulanayusuf6-gif/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/hafizhmaulanayusuf6-gif/hafizhmaulanayusuf6-gif/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+### Reach Me
+
+<p>
+  <a href="mailto:hafizhmaulanayusuf6@gmail.com">
+    <img src="https://img.shields.io/badge/email-hafizhmaulanayusuf6%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0d1117" alt="Email" />
+  </a>
+  <a href="https://fizzdev.vercel.app">
+    <img src="https://img.shields.io/badge/portfolio-fizzdev.vercel.app-161b22?style=flat-square&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" />
+  </a>
+  <a href="https://instagram.com/hafizhmaulanayusuf_">
+    <img src="https://img.shields.io/badge/instagram-@hafizhmaulanayusuf__-161b22?style=flat-square&logo=instagram&logoColor=E4405F&labelColor=0d1117" alt="Instagram" />
+  </a>
+  <a href="https://tiktok.com/@HFZH.dev">
+    <img src="https://img.shields.io/badge/tiktok-@HFZH.dev-161b22?style=flat-square&logo=tiktok&logoColor=white&labelColor=0d1117" alt="TikTok" />
+  </a>
+</p>
+
+<br/>
+
+```text
+Stay curious. Keep building.
+```
+
+</div>
+
+<!-- FOOTER BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:172554,100:1d4ed8&height=100&section=footer" width="100%" />
+</p>
