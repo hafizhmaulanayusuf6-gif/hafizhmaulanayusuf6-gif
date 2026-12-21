@@ -1,4 +1,4 @@
-<!-- HEADER BANNER -->
+[<!-- HEADER BANNER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:172554,100:1d4ed8&height=200&section=header&text=Hafizh%20%7C%20FIZZ.DEV&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Development%20Student%20%E2%80%A2%20Indonesia&descAlignY=60&descSize=16" width="100%" />
 </p>
@@ -155,3 +155,4 @@ Stay curious. Keep building.
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:172554,100:1d4ed8&height=100&section=footer" width="100%" />
 </p>
+](https://github.com/hafizhmaulanayusuf6-gif/my_portofolio.git)
