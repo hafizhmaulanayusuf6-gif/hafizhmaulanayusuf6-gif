@@ -1,17 +1,17 @@
-[<!-- HEADER BANNER -->
+<!-- HEADER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:172554,100:1d4ed8&height=200&section=header&text=Hafizh%20%7C%20FIZZ.DEV&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Development%20Student%20%E2%80%A2%20Indonesia&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7a390a,100:ff7614&height=200&section=header&text=Hafizh%20%7C%20FIZZ.DEV&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Development%20Student%20%E2%80%A2%20Indonesia&descAlignY=60&descSize=16" width="100%" />
 </p>
 
 <!-- TYPING ANIMATION & BADGES -->
 <div align="center">
   <a href="https://fizzdev.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Flutter+%26+Dart+Mobile+Developer;Laravel+%26+Full-Stack+Web+Developer;Building+Real-World+Projects;Always+Learning+%26+Improving" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=FF984F&center=true&vCenter=true&width=520&lines=Flutter+%26+Dart+Mobile+Developer;Laravel+%26+Full-Stack+Web+Developer;Building+Real-World+Projects;Always+Learning+%26+Improving" alt="Typing SVG" />
   </a>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=hafizhmaulanayusuf6-gif&label=Views&color=1f6feb&style=flat-square" alt="Profile Views" />
-    <img src="https://img.shields.io/github/followers/hafizhmaulanayusuf6-gif?label=Followers&style=flat-square&color=1f6feb&labelColor=161b22" alt="Followers" />
+    <img src="https://komarev.com/ghpvc/?username=hafizhmaulanayusuf6-gif&label=Views&color=e06812&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/hafizhmaulanayusuf6-gif?label=Followers&style=flat-square&color=e06812&labelColor=161b22" alt="Followers" />
   </p>
 </div>
 
@@ -105,15 +105,15 @@ Kalau mau diskusi soal project, kolaborasi, atau sekadar ngobrol soal ngoding, *
 ### GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats-ten-gamma-49.vercel.app/api?username=hafizhmaulanayusuf6-gif&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=c9d1d9&icon_color=38bdf8&ring_color=38bdf8" alt="Hafizh GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-ten-gamma-49.vercel.app/api/top-langs/?username=hafizhmaulanayusuf6-gif&layout=compact&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=c9d1d9" alt="Most Used Languages" />
+  <img height="165" src="https://github-readme-stats-ten-gamma-49.vercel.app/api?username=hafizhmaulanayusuf6-gif&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=ff984f&text_color=c9d1d9&icon_color=ff7614&ring_color=ff7614" alt="Hafizh GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-ten-gamma-49.vercel.app/api/top-langs/?username=hafizhmaulanayusuf6-gif&layout=compact&bg_color=0d1117&border_color=30363d&title_color=ff984f&text_color=c9d1d9" alt="Most Used Languages" />
 </p>
 
 <p>
-  <img height="165" src="https://streak-stats.demolab.com?user=hafizhmaulanayusuf6-gif&background=0d1117&border=30363d&stroke=30363d&ring=38bdf8&fire=f97316&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=hafizhmaulanayusuf6-gif&background=0d1117&border=30363d&stroke=30363d&ring=ff7614&fire=ff8b37&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff984f&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
 </p>
 
-<!-- ANIMASI ULAR KONTRIBUSI (Aktif setelah Langkah 2) -->
+<!-- ANIMASI ULAR KONTRIBUSI -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hafizhmaulanayusuf6-gif/hafizhmaulanayusuf6-gif/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hafizhmaulanayusuf6-gif/hafizhmaulanayusuf6-gif/output/github-contribution-grid-snake.svg" />
@@ -133,7 +133,7 @@ Kalau mau diskusi soal project, kolaborasi, atau sekadar ngobrol soal ngoding, *
     <img src="https://img.shields.io/badge/email-hafizhmaulanayusuf6%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0d1117" alt="Email" />
   </a>
   <a href="https://fizzdev.vercel.app">
-    <img src="https://img.shields.io/badge/portfolio-fizzdev.vercel.app-161b22?style=flat-square&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/portfolio-fizzdev.vercel.app-e06812?style=flat-square&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" />
   </a>
   <a href="https://instagram.com/hafizhmaulanayusuf_">
     <img src="https://img.shields.io/badge/instagram-@hafizhmaulanayusuf__-161b22?style=flat-square&logo=instagram&logoColor=E4405F&labelColor=0d1117" alt="Instagram" />
@@ -153,6 +153,5 @@ Stay curious. Keep building.
 
 <!-- FOOTER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:172554,100:1d4ed8&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7a390a,100:ff7614&height=100&section=footer" width="100%" />
 </p>
-](https://github.com/hafizhmaulanayusuf6-gif/my_portofolio.git)
