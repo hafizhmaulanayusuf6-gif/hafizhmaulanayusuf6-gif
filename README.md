@@ -1,7 +1,7 @@
 <!-- HERO PROFILE CARD -->
 <p align="center">
   <a href="https://fizzdev.vercel.app/">
-    <img src="./assets/hero-card.png" width="100%" alt="Hafizh | FIZZ.DEV" />
+    <img src="./assets/hero-card.svg" width="100%" alt="Hafizh | FIZZ.DEV" />
   </a>
 </p>
 
