@@ -80,8 +80,8 @@ Kalau mau diskusi soal project, kolaborasi, atau sekadar ngobrol soal ngoding, *
 ### GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hafizhmaulanayusuf6-gif&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=fb923c&text_color=c9d1d9&icon_color=f97316&ring_color=f97316&border_radius=6" alt="hafizhmaulanayusuf6-gif GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafizhmaulanayusuf6-gif&layout=compact&bg_color=0d1117&border_color=30363d&title_color=fb923c&text_color=c9d1d9&icon_color=f97316&ring_color=f97316&border_radius=6" alt="Most Used Languages" />
+  <img height="165" src="https://github-readme-stats-lpxl.vercel.app/api?username=hafizhmaulanayusuf6-gif&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=fb923c&text_color=c9d1d9&icon_color=f97316&ring_color=f97316&border_radius=6" alt="hafizhmaulanayusuf6-gif GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-lpxl.vercel.app/api/top-langs/?username=hafizhmaulanayusuf6-gif&layout=compact&bg_color=0d1117&border_color=30363d&title_color=fb923c&text_color=c9d1d9&icon_color=f97316&ring_color=f97316&border_radius=6" alt="Most Used Languages" />
 </p>
 
 <p>
